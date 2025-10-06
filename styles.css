@@ -7,7 +7,7 @@ body {
   font-style: normal;
 }
 .site-header {
-    background-color: rgb(200, 200, 200);
+    background-color: rgb(180, 227, 255);
     padding: 30px;
 }
 
@@ -16,7 +16,7 @@ body {
 }
 
 .footer-content{
-    background-color: rgb(200, 200, 200);
+    background-color: rgb(180, 227, 255);
     padding: 30px;
     color: rgb(255, 255, 255);
 }
